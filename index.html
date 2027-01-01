@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MUSE 2.0</title>
+<style>
+body{margin:0;font-family:Arial;background:#070b1f;color:white;text-align:center;padding:30px}
+h1{color:#8b5cf6}
+.box{background:#121a3a;border:1px solid #8b5cf6;border-radius:20px;padding:20px;max-width:500px;margin:auto}
+input{width:75%;padding:12px;border-radius:12px;border:0}
+button{padding:12px 16px;border:0;border-radius:12px;background:#8b5cf6;color:white}
+#reply{margin-top:20px;color:#c4b5fd}
+</style>
+</head>
+<body>
+<h1>MUSE 2.0</h1>
+<p>Vanakkam Boss, naan unga AI assistant</p>
+<div class="box">
+<input id="msg" placeholder="Task type pannunga...">
+<button onclick="send()">↑</button>
+<div id="reply"></div>
+</div>
+<script>
+function send(){
+  let t=document.getElementById('msg').value;
+  document.getElementById('reply').innerText='Puriyudhu Boss: '+t;
+}
+</script>
+</body>
+</html>
